@@ -1,5 +1,4 @@
-# Godot auto generated files
-*.gen.*
+# Godot 4+ specific ignores
 .godot/
 
 # Ignore library files but not the gdextension file
@@ -19,6 +18,33 @@ game/bin/windows/*
 !game/bin/*.gdextension
 .sconsign*.dblite
 
+# IDE and OS specific
+.idea/
+.vscode/
+!.vscode/extensions.json#
+.DS_Store
+
+# Potential build/output folders
+build/
+bin/
+out/
+
+# Package Managers
+/vcpkg
+
+# Binaries
+*.o
+*.obj
+*.lib
+*.config
+*.dll
+
+# Logs
+*.log
+
+# Translations
+*.translation
+
 # Ignore custom.py
 custom.py
 
@@ -27,44 +53,3 @@ compile_commands.json
 
 # Ignore files generated for documentation
 /extension/gen
-
-# Binaries
-*.o
-*.os
-*.so
-*.obj
-*.bc
-*.pyc
-*.dblite
-*.pdb
-*.lib
-*.config
-*.creator
-*.creator.user
-*.files
-*.includes
-*.idb
-*.exp
-*.dll
-
-# Other stuff
-*.log
-
-# VSCode
-.vscode/*
-!.vscode/extensions.json
-.DS_Store
-
-# Visual Studio
-/.vs
-/out
-
-# Jetbrains
-.idea/
-
-# Cmake
-cmake-build*
-CMakeUserPresets.json
-
-/vcpkg
-/build
